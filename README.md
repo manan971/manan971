@@ -9,13 +9,13 @@ CS Engineering student focused on backend and web development.
 - MongoDB
 - REST APIs
 
-## Skills
+## Technical Skills
 - C
 - C++
 - Java
-- OOP
+- Object-Oriented Programming
 - File Handling
-- DSA
+- Data Structures & Algorithms
 
 ## Projects
 - Student Record Manager (C++)
@@ -23,5 +23,5 @@ CS Engineering student focused on backend and web development.
 
 ## Goals
 - Secure a backend/web development internship
-- Build practical projects
-- Improve problem-solving and development skills
+- Build practical engineering projects
+- Improve backend development skills
